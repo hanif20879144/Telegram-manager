@@ -1,0 +1,38 @@
+appId: com.local.telegramaccountmanager
+productName: Telegram Account Manager
+copyright: Copyright (c) 2026 Telegram Account Manager
+directories:
+  output: release
+  buildResources: resources
+files:
+  - dist/**/*
+  - dist-electron/**/*
+  - package.json
+  - node_modules/**/*
+  - "!**/*.map"
+  - "!**/src/**"
+asar: true
+asarUnpack:
+  - "**/*.node"
+  - "**/*.dll"
+  - "**/*.so"
+  - "**/*.dylib"
+  - "**/node_modules/@prebuilt-tdlib/**/*"
+  - "**/node_modules/better-sqlite3/**/*"
+  - "**/node_modules/tdl/**/*"
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  artifactName: Telegram-Account-Manager-Setup.exe
+  signAndEditExecutable: false
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Telegram Account Manager
+  artifactName: Telegram-Account-Manager-Setup.exe
+  deleteAppDataOnUninstall: false
