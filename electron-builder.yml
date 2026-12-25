@@ -17,7 +17,7 @@ files:
   - "!**/*.d.cts"
   - "!**/*.d.mts"
   - "!**/*.md"
-  - "!**/src/**"
+  - "!src/**"
   - "!node_modules/lucide-react/**"
   - "!node_modules/react/**"
   - "!node_modules/react-dom/**"
